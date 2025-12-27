@@ -4,5 +4,3 @@
   <p>⭐ Star this repo if you find it helpful!</p>
   <p><em>Developed from scratch with assistance from <strong>GitHub Copilot</strong>.</em></p>
 </div>
-
-[LICENSE](LICENSE)
