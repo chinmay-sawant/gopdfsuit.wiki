@@ -1,4 +1,3 @@
-## 📄 License
 MIT License - see [LICENSE](LICENSE)
 ---
 <div align="center">
