@@ -6,6 +6,24 @@ Welcome to the official wiki for **gopdfsuit**. This project is a Go-based toolk
 
 As of now, I am the **sole developer** working on this suite. While the project is growing, I am actively looking for contributors and feedback to make it even better.
 
+> [!IMPORTANT]
+> **Using gopdfsuit in production?**
+> If you are using gopdfsuit in your organization or are planning to use it, please let me know via any of my socials! Knowing how the tool is being used helps me prioritize the right features.
+---
+
+## 🚀 Deployment & Security
+
+> [!CAUTION]
+> **DO NOT DEPLOY** this application on a public network. As of now, gopdfsuit does not have built-in security features (authentication/authorization).
+> To use it securely, you should deploy the app in a **private network** and use your own middleware (like an API Gateway or Reverse Proxy) to handle security before passing requests to the suite.
+
+### Deployment Options
+
+1. **Official Docker Image:** You can use the pre-built Docker image provided by the `gopdfsuit` repository.
+2. **Local Build:** You can build your own Docker image locally. Refer to the `Makefile` in the root directory for build commands.
+3. **Sidecar Deployment:** For Kubernetes or OKD environments, you can deploy `gopdfsuit` as a sidecar container alongside your main application.
+4. **Standalone Server:** You can run the binary directly on your internal server.
+---
 ## 🤝 How to Contribute
 
 If you are interested in contributing, your help is more than welcome! Whether it's fixing a bug or suggesting a new feature, here is how you can get involved:
